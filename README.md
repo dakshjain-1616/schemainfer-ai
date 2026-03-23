@@ -1,3 +1,4 @@
+[![Try NEO in VS Code](https://img.shields.io/badge/VS%20Code-Try%20NEO-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=NeoResearchInc.heyneo)
 # SchemaInfer-AI 🚀  
 **Instantly infer database schemas from raw CSV/JSON files using AI and smart algorithms.**  
 
