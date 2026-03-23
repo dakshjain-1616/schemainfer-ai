@@ -1,5 +1,7 @@
 [![Try NEO in VS Code](https://img.shields.io/badge/VS%20Code-Try%20NEO-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=NeoResearchInc.heyneo)
 # SchemaInfer-AI 🚀  
+
+> Built autonomously using [NEO](https://heyneo.so) — your autonomous AI Agent
 **Instantly infer database schemas from raw CSV/JSON files using AI and smart algorithms.**  
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
